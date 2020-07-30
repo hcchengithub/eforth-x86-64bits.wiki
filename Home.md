@@ -1,0 +1,1 @@
+2020/07/30 13:42:07 當初開發過程的筆記都在 Evernote 上, search tag:forth eforth64 即得。 UTS TR AH7139_01 有很豐富的資料。
